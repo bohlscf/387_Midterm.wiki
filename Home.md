@@ -1,0 +1,1 @@
+Welcome to the 387_Midterm wiki! The link to my video is [here](https://www.youtube.com/watch?v=yFm0fToIo6c).
