@@ -4,7 +4,7 @@ For this project, I used four tilt switches to create a joystick on the smaller 
 
 The link to how my joystick works is [here](https://www.youtube.com/watch?v=yFm0fToIo6c).
 
-**Joystick With Counter**
+**Joystick With Counter (Tilt Memory)**
 
 Then, I used the joystick to create a device that remembers the amount of times the joystick is tilted each way. The LEDs light up each time it is tilted the specified way and when it is counting back the number of times tilted. Once you press the button, inputs will no longer be taken and the LEDs will light up.
 
